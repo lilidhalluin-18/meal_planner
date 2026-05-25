@@ -1,0 +1,17 @@
+node_modules/
+*.apk
+.expo/
+dist/
+build/
+android/
+ios/
+*.apk
+*.aab
+.env
+.env.local
+.env.production
+npm-debug.log
+yarn-error.log
+.DS_Store
+*.orig.*
+web-build/
